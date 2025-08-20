@@ -39,6 +39,11 @@ class AppTheme {
         fontWeight: FontWeight.w500,
         color: grey,
       ),
+      labelLarge: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.w500,
+        color: white,
+      ),
     ),
   );
 }
