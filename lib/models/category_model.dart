@@ -8,10 +8,7 @@ class CategoryModel {
     required this.imageName,
   });
   static List<CategoryModel> categories = [
-    CategoryModel(id: "", name: "Genral", imageName: "genral"),
-    CategoryModel(id: "", name: "Business", imageName: "business"),
-    CategoryModel(id: "", name: "Business", imageName: "business"),
-    CategoryModel(id: "", name: "Business", imageName: "business"),
-    CategoryModel(id: "", name: "Business", imageName: "business"),
+    CategoryModel(id: "general", name: "Genral", imageName: "genral"),
+    CategoryModel(id: "business", name: "Business", imageName: "business"),
   ];
 }
