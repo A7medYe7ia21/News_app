@@ -16,10 +16,16 @@ class ApiService {
     return SourcesResponse.fromJson(json);
   }
 
-  static Future<Newsresponce> getNews(String sourceId) async {
+  static Future<Newsresponce> getNews(
+    String sourceId, {
+    int page = 1,
+    int pageSize = 8,
+  }) async {
     Uri uri = Uri.https(ApiConstants.baseURL, ApiConstants.newsEndpoint, {
       'apiKey': ApiConstants.apiKey,
       'sources': sourceId,
+      'page': page.toString(),
+      'pageSize': pageSize.toString(),
     });
     http.Response response = await http.get(uri);
     Map<String, dynamic> json = jsonDecode(response.body);

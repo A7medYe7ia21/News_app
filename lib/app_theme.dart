@@ -44,6 +44,37 @@ class AppTheme {
         fontWeight: FontWeight.w500,
         color: white,
       ),
+      bodyMedium: TextStyle(fontSize: 16, color: white),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: black,
+      hintStyle: TextStyle(
+        color: white,
+        fontSize: 16,
+        fontWeight: FontWeight.w400,
+      ),
+      prefixIconColor: white,
+      contentPadding: EdgeInsets.symmetric(vertical: 16, horizontal: 16),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(12)),
+
+        borderSide: BorderSide(color: white),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(12)),
+        borderSide: BorderSide(color: white, width: 2),
+      ),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.all(Radius.circular(12)),
+        borderSide: BorderSide(color: white),
+      ),
+      labelStyle: TextStyle(color: white, fontSize: 16),
+    ),
+    textSelectionTheme: TextSelectionThemeData(
+      cursorColor: white,
+      selectionColor: white,
+      selectionHandleColor: white,
     ),
   );
 }
