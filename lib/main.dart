@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tryiak/home_screen.dart';
 
 void main() {
   runApp(Tryiak());
@@ -9,6 +10,10 @@ class Tryiak extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp();
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      routes: {HomeScreen.routeName: (context) => HomeScreen()},
+      initialRoute: HomeScreen.routeName,
+    );
   }
 }
