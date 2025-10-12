@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tryiak/get_start_screen.dart';
 import 'package:tryiak/home_screen.dart';
 
 void main() {
@@ -12,8 +13,11 @@ class Tryiak extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      routes: {HomeScreen.routeName: (context) => HomeScreen()},
-      initialRoute: HomeScreen.routeName,
+      routes: {
+        HomeScreen.routeName: (context) => HomeScreen(),
+        GetStartScreen.routeName: (context) => GetStartScreen(),
+      },
+      initialRoute: GetStartScreen.routeName,
     );
   }
 }
