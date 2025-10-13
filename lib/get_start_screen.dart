@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:tryiak/auth/sign_up_forpatient.dart';
+import 'package:tryiak/auth/sign_up_forpharmacy.dart';
 
 class GetStartScreen extends StatefulWidget {
   static const String routeName = "/getstart";
@@ -79,7 +81,17 @@ class _GetStartedScreenState extends State<GetStartScreen> {
                   onPressed: selectedRole == null
                       ? null
                       : () {
-                          Navigator.pushNamed(context, '/signin');
+                          if (selectedRole == "patient") {
+                            Navigator.pushNamed(
+                              context,
+                              SignUpForpatient.routeName,
+                            );
+                          } else if (selectedRole == "pharmacy") {
+                            Navigator.pushNamed(
+                              context,
+                              SignUpForpharmacy.routeName,
+                            );
+                          }
                         },
                   child: const Text(
                     "CONTINUE",
@@ -106,7 +118,7 @@ class _GetStartedScreenState extends State<GetStartScreen> {
                       Navigator.pushNamed(context, '/signin');
                     },
                     child: const Text(
-                      "Sign In",
+                      "Sign in",
                       style: TextStyle(
                         color: Color(0xFF37A950),
                         fontSize: 16,
