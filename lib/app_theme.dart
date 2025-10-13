@@ -5,6 +5,7 @@ class AppTheme {
   static const Color green = Color(0xFF37A950);
   static const Color gray = Color(0xFF151052);
   static const Color red = Color(0xFFFF5659);
+  static const Color white = Colors.white;
 
   static ThemeData lightTheme = ThemeData(
     primaryColor: primaryColor,
