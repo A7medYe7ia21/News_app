@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tryiak/auth/sign_in.dart';
 import 'package:tryiak/auth/sign_up_forpatient.dart';
 import 'package:tryiak/auth/sign_up_forpharmacy.dart';
 
@@ -115,7 +116,7 @@ class _GetStartedScreenState extends State<GetStartScreen> {
                   ),
                   GestureDetector(
                     onTap: () {
-                      Navigator.pushNamed(context, '/signin');
+                      Navigator.of(context).pushNamed(SignIn.routeName);
                     },
                     child: const Text(
                       "Sign in",

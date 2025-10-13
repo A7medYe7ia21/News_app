@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:tryiak/app_theme.dart';
+import 'package:tryiak/auth/sign_in.dart';
 
 class SignUpForpatient extends StatefulWidget {
   static const String routeName = "/signUpPatient";
@@ -119,7 +120,9 @@ class _SignUpForPatientState extends State<SignUpForpatient> {
                         ),
                       ),
                       GestureDetector(
-                        onTap: () {},
+                        onTap: () {
+                          Navigator.of(context).pushNamed(SignIn.routeName);
+                        },
                         child: const Text(
                           "Sign in",
                           style: TextStyle(

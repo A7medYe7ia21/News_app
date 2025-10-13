@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tryiak/auth/sign_in.dart';
 import 'package:tryiak/auth/sign_up_forpatient.dart';
 import 'package:tryiak/auth/sign_up_forpharmacy.dart';
 import 'package:tryiak/get_start_screen.dart';
@@ -22,6 +23,7 @@ class Tryiak extends StatelessWidget {
         GetStartScreen.routeName: (context) => GetStartScreen(),
         SignUpForpharmacy.routeName: (context) => SignUpForpharmacy(),
         SignUpForpatient.routeName: (context) => SignUpForpatient(),
+        SignIn.routeName: (context) => SignIn(),
       },
       initialRoute: GetStartScreen.routeName,
     );
