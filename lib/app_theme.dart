@@ -5,6 +5,7 @@ class AppTheme {
   static const Color green = Color(0xFF37A950);
   static const Color gray = Color(0xFF151052);
   static const Color red = Color(0xFFFF5659);
+  static const Color gray2 = Color(0xFFF3F4F6);
 
   static ThemeData lightTheme = ThemeData(
     primaryColor: primaryColor,
@@ -31,6 +32,17 @@ class AppTheme {
         borderSide: BorderSide(color: red),
         borderRadius: BorderRadius.circular(10),
       ),
+    ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      backgroundColor: gray2,
+      type: BottomNavigationBarType.fixed,
+      selectedItemColor: gray,
+      unselectedItemColor: gray,
+    ),
+    floatingActionButtonTheme: FloatingActionButtonThemeData(
+      backgroundColor: primaryColor,
+      foregroundColor: Colors.white,
+      shape: CircleBorder(side: BorderSide(width: 5, color: primaryColor)),
     ),
 
     elevatedButtonTheme: ElevatedButtonThemeData(
