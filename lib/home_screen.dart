@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:tryiak/ask_pharmacy_screen.dart';
 import 'package:tryiak/history_tab.dart';
-import 'package:tryiak/home_tab.dart';
+import 'package:tryiak/tabs/home_tab/home_tab.dart';
 import 'package:tryiak/nav_bar_icon.dart';
 import 'package:tryiak/profile_tab.dart';
 import 'package:tryiak/search_tab.dart';
