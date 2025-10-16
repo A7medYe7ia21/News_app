@@ -12,7 +12,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Supabase.initialize(
-    url: 'https://abpdbywvoyhwlsvwhfov.supabase.co', // من لوحة supabase
+    url: 'https://abpdbywvoyhwlsvwhfov.supabase.co',
     anonKey:
         'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFicGRieXd2b3lod2xzdndoZm92Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNDQ5OTAsImV4cCI6MjA3NTkyMDk5MH0.lVhoCNGawH75XsSibsF57Ce8teyNXr8d3tb-7Zaopkc',
   );
@@ -34,7 +34,7 @@ class Tryiak extends StatelessWidget {
         SignIn.routeName: (context) => SignIn(),
         AskPharmacyScreen.routeName: (context) => AskPharmacyScreen(),
       },
-      initialRoute: HomeScreen.routeName,
+      initialRoute: SignIn.routeName,
     );
   }
 }
