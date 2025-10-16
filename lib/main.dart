@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'package:supabase_flutter/supabase_flutter.dart';
+=======
+import 'package:tryiak/ask_pharmacy_screen.dart';
+>>>>>>> feature/home-tab
 import 'package:tryiak/auth/sign_in.dart';
 import 'package:tryiak/auth/sign_up_forpatient.dart';
 import 'package:tryiak/auth/sign_up_forpharmacy.dart';
@@ -31,8 +35,9 @@ class Tryiak extends StatelessWidget {
         SignUpForpharmacy.routeName: (context) => SignUpForpharmacy(),
         SignUpForpatient.routeName: (context) => SignUpForpatient(),
         SignIn.routeName: (context) => SignIn(),
+        AskPharmacyScreen.routeName: (context) => AskPharmacyScreen(),
       },
-      initialRoute: GetStartScreen.routeName,
+      initialRoute: HomeScreen.routeName,
     );
   }
 }
