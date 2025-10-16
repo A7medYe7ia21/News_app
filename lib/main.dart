@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
-<<<<<<< HEAD
 import 'package:supabase_flutter/supabase_flutter.dart';
-=======
 import 'package:tryiak/ask_pharmacy_screen.dart';
->>>>>>> feature/home-tab
 import 'package:tryiak/auth/sign_in.dart';
 import 'package:tryiak/auth/sign_up_forpatient.dart';
 import 'package:tryiak/auth/sign_up_forpharmacy.dart';

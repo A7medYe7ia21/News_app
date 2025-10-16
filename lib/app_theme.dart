@@ -5,11 +5,10 @@ class AppTheme {
   static const Color green = Color(0xFF37A950);
   static const Color gray = Color(0xFF151052);
   static const Color red = Color(0xFFFF5659);
-<<<<<<< HEAD
+
   static const Color white = Colors.white;
-=======
+
   static const Color gray2 = Color(0xFFF3F4F6);
->>>>>>> feature/home-tab
 
   static ThemeData lightTheme = ThemeData(
     primaryColor: primaryColor,
