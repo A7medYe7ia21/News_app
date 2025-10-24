@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tryiak/tabs/home_tab/category_screen.dart';
+import 'package:tryiak/tabs/home/category_screen.dart';
 
 class Shopping extends StatelessWidget {
   @override

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:tryiak/app_theme.dart';
-import 'package:tryiak/tabs/home_tab/home_panel.dart';
-import 'package:tryiak/tabs/home_tab/shopping.dart';
+import 'package:tryiak/search_screen.dart';
+import 'package:tryiak/tabs/home/home_panel.dart';
+import 'package:tryiak/tabs/home/shopping.dart';
 
 class HomeTab extends StatelessWidget {
   const HomeTab({super.key});
@@ -34,7 +35,6 @@ class HomeTab extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // صف الأيقونات (menu + bag)
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
@@ -61,7 +61,6 @@ class HomeTab extends StatelessWidget {
 
                   const SizedBox(height: 25),
 
-                  // نص الترحيب
                   const Text(
                     "Hello",
                     style: TextStyle(
@@ -81,35 +80,42 @@ class HomeTab extends StatelessWidget {
 
                   const SizedBox(height: 20),
 
-                  TextField(
-                    decoration: InputDecoration(
-                      hintText: "Search...",
-                      hintStyle: const TextStyle(color: Colors.grey),
-                      border: InputBorder.none,
-                      contentPadding: const EdgeInsets.symmetric(
-                        vertical: 14,
-                        horizontal: 16,
-                      ),
-                      prefixIcon: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 12),
-                        child: SvgPicture.asset(
-                          "assets/icons/search2.svg",
-                          height: 20,
-                          width: 20,
-                          fit: BoxFit.scaleDown,
+                  GestureDetector(
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const SearchScreen(),
                         ),
-                      ),
-
-                      suffixIcon: InkWell(
-                        onTap: () {},
-                        child: const Icon(
-                          Icons.mic,
-                          color: AppTheme.primaryColor,
+                      );
+                    },
+                    child: AbsorbPointer(
+                      // بيمنع الكتابة جوه التيكست فيلد الأصلي
+                      child: TextField(
+                        decoration: InputDecoration(
+                          hintText: "Search...",
+                          hintStyle: const TextStyle(color: Colors.grey),
+                          border: InputBorder.none,
+                          contentPadding: const EdgeInsets.symmetric(
+                            vertical: 14,
+                            horizontal: 16,
+                          ),
+                          prefixIcon: Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 12),
+                            child: SvgPicture.asset(
+                              "assets/icons/search2.svg",
+                              height: 20,
+                              width: 20,
+                              fit: BoxFit.scaleDown,
+                            ),
+                          ),
+                          suffixIcon: const Icon(
+                            Icons.mic,
+                            color: AppTheme.primaryColor,
+                          ),
                         ),
                       ),
                     ),
-                    onTapOutside: (_) =>
-                        FocusManager.instance.primaryFocus?.unfocus(),
                   ),
 
                   const SizedBox(height: 15),

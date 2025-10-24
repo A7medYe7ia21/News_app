@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:tryiak/ask_pharmacy_screen.dart';
-import 'package:tryiak/history_tab.dart';
-import 'package:tryiak/tabs/home_tab/home_tab.dart';
+import 'package:tryiak/tabs/order/orders_tab.dart';
+import 'package:tryiak/tabs/home/home_tab.dart';
 import 'package:tryiak/nav_bar_icon.dart';
-import 'package:tryiak/profile_tab.dart';
-import 'package:tryiak/search_tab.dart';
+import 'package:tryiak/tabs/profile/profile_tab.dart';
 
 class HomeScreen extends StatefulWidget {
   static const String routeName = "/home";
@@ -16,7 +14,7 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   int currentIndex = 0;
 
-  List<Widget> tabs = [HomeTab(), SearchTab(), ProfileTab(), HistoryTab()];
+  List<Widget> tabs = [HomeTab(), ProfileTab(), OrdersTab()];
 
   @override
   Widget build(BuildContext context) {

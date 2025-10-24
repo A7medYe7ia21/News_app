@@ -1,16 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:tryiak/app_theme.dart';
 import 'package:tryiak/medicine_item.dart';
-import 'package:tryiak/medicine_model.dart';
+import 'package:tryiak/models/medicine_model.dart';
 
 class CategoryScreen extends StatelessWidget {
   final String categoryName;
 
-  const CategoryScreen({super.key, required this.categoryName});
+  const CategoryScreen({required this.categoryName});
 
   @override
   Widget build(BuildContext context) {
-    // ✅ الأدوية اللي هتتعرض
     final List<MedicineModel> medicines = [
       MedicineModel(name: "Panadol", imagePath: "assets/med1.png", price: 5.5),
       MedicineModel(name: "Brufen", imagePath: "assets/med1.png", price: 6.0),
