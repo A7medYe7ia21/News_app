@@ -34,7 +34,7 @@ class Tryiak extends StatelessWidget {
         SignIn.routeName: (context) => SignIn(),
         AskPharmacyScreen.routeName: (context) => AskPharmacyScreen(),
       },
-      initialRoute: SignIn.routeName,
+      initialRoute: HomeScreen.routeName,
     );
   }
 }

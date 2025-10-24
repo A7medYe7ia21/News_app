@@ -37,29 +37,17 @@ class _HomeScreenState extends State<HomeScreen> {
             activeIcon: NavBarIcon(imageName: "home_active"),
           ),
           BottomNavigationBarItem(
-            icon: NavBarIcon(imageName: "search"),
-            label: "Search",
-            activeIcon: NavBarIcon(imageName: "search_active"),
-          ),
-          BottomNavigationBarItem(
             icon: NavBarIcon(imageName: "profile"),
             label: "Profile",
             activeIcon: NavBarIcon(imageName: "profile_active"),
           ),
           BottomNavigationBarItem(
             icon: NavBarIcon(imageName: "history"),
-            label: "History",
+            label: "Orders",
             activeIcon: NavBarIcon(imageName: "history_active"),
           ),
         ],
       ),
-
-      floatingActionButton: FloatingActionButton(
-        onPressed: () =>
-            Navigator.of(context).pushNamed(AskPharmacyScreen.routeName),
-        child: Icon(Icons.document_scanner, size: 36),
-      ),
-      floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
     );
   }
 }

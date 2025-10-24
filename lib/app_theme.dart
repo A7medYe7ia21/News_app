@@ -1,14 +1,12 @@
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  static const Color primaryColor = Color(0xFF38B6FF);
+  static const Color primaryColor = Color(0xFF75DDFA);
   static const Color green = Color(0xFF37A950);
   static const Color gray = Color(0xFF151052);
   static const Color red = Color(0xFFFF5659);
-
+  static const Color gray2 = Color(0xFFD9D9D9);
   static const Color white = Colors.white;
-
-  static const Color gray2 = Color(0xFFF3F4F6);
 
   static ThemeData lightTheme = ThemeData(
     primaryColor: primaryColor,
@@ -37,7 +35,7 @@ class AppTheme {
       ),
     ),
     bottomNavigationBarTheme: BottomNavigationBarThemeData(
-      backgroundColor: gray2,
+      backgroundColor: white,
       type: BottomNavigationBarType.fixed,
       selectedItemColor: gray,
       unselectedItemColor: gray,

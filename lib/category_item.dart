@@ -22,7 +22,7 @@ class CategoryItem extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
         margin: const EdgeInsets.only(right: 10),
         decoration: BoxDecoration(
-          color: AppTheme.gray2,
+          color: AppTheme.white,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Row(
